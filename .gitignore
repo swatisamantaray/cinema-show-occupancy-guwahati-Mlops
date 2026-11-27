@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+mlruns/
+mlartifacts/
+data/processed/
+*.pyc
+.ipynb_checkpoints/
+G155_MP245.zip
+data/raw/holdout_features.csv

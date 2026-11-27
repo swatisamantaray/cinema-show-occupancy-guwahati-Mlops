@@ -1,0 +1,53 @@
+group_id: G155
+problem_id: MP245
+data_issues:
+  leaking_column:
+    present: false
+    column: null
+  unit_mixup:
+    present: true
+    column: distance_to_metro_km
+    group_value: Mall
+    factor: 1000
+  sentinel_value:
+    present: true
+    column: show_hour
+    value: 999
+    count: 51
+  duplicate_rows:
+    present: true
+    count: 58
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+  target_typos:
+    present: true
+    count: 9
+  spelling_variants:
+    present: false
+    column: null
+    true_levels: null
+tracking:
+  experiment_name: null
+  best_run_id: null
+  registered_model_name: null
+  champion_version: null
+monitoring:
+  psi:
+    ticket_price_rs: 3.4238386195038997
+    days_since_release: 0.0518418151993363
+    star_rating: 0.02577620762184024
+    show_hour: 0.041620794454573305
+    screen_seats: 0.030535299764679443
+    distance_to_metro_km: 0.6669136200287042
+  most_drifted_feature: ticket_price_rs
+  mae_by_group:
+    City Centre: null
+    Mall: null
+    Highway: null
+  worst_served_group: null
+  mae_v1_on_check: null
+  mae_v2_on_check: null
+  decision: null
