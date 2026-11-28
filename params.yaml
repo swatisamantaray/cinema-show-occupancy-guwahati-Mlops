@@ -25,5 +25,6 @@ monitoring:
 
 # Part B: model configuration to be completed with your teammate
 model:
-  name: null
+  name: mp245-occupancy
+  experiment_name: mp245-occupancy-v1
   random_state: 42
