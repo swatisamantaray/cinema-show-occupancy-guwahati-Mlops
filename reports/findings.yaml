@@ -30,10 +30,10 @@ data_issues:
     column: null
     true_levels: null
 tracking:
-  experiment_name: null
-  best_run_id: null
-  registered_model_name: null
-  champion_version: null
+  experiment_name: mp245-occupancy-v1
+  best_run_id: 0ba0a7e492ad4e239f8dcf99786d62cb
+  registered_model_name: mp245-occupancy
+  champion_version: 1
 monitoring:
   psi:
     ticket_price_rs: 3.4238386195038997
