@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mp245-svc
+  labels:
+    app: mp245-api
+    group: g155
+spec:
+  type: ClusterIP
+  selector:
+    app: mp245-api
+  ports:
+    - port: 80
+      targetPort: 8000
+      protocol: TCP
