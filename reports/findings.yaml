@@ -51,3 +51,13 @@ monitoring:
   mae_v1_on_check: null
   mae_v2_on_check: null
   decision: null
+
+evaluation:
+  dataset: data/raw/later.csv
+  baseline_mae: 21.0546
+  v1_overall_mae: 9.4087
+  improvement_percent: 55.31
+  location_wise_mae:
+    City Centre: 5.3674
+    Highway: 15.1812
+    Mall: 5.2371
